@@ -2,5 +2,9 @@
   "name": "danish-tradingagency",
   "compatibility_date": "2026-12-17",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "danishtradingagency.com", "custom_domain": true },
+    { "pattern": "www.danishtradingagency.com", "custom_domain": true }
+  ],
   "assets": { "directory": "./public" }
 }
