@@ -1,0 +1,144 @@
+/* Premium estate review, January 2027 — unpublised until owner approves.
+   Original Danish photography, a supplier-supplied gifting reference, and one
+   enhanced editorial trio. Existing pricing, lab, checkout and contact retained. */
+:root{--ink:#263a2b;--leaf:#203a2b;--mid:#687955;--gold:#d9b87b;--pale:#f4f0e6;--line:#dfd7c7;--plum:#74513f}
+body{background:#fcfaf5;color:var(--ink)}
+body header{background:#fcfaf5!important}
+body .top{background:#21382a!important}
+body .in{max-width:1260px}
+body h1,body h2,body h3{letter-spacing:-.025em}
+body h1{font-size:clamp(40px,4.6vw,67px)}body h2{font-size:clamp(32px,3.5vw,51px)}
+body .band{padding-block:clamp(42px,6vw,82px)}body .band:first-child{padding-top:46px}
+body .btn{border-radius:4px;min-height:48px;font-weight:600}
+body .btn.f{background:#233e2d;border-color:#233e2d}
+body .btn.f:hover{background:#466349}
+body .estate-hero{display:grid;grid-template-columns:minmax(340px,.83fr) minmax(0,1.17fr);background:#203b2b;color:#fff8eb;min-height:clamp(460px,67vh,690px)}
+body .estate-copy{padding:clamp(40px,6.5vw,100px) clamp(32px,5vw,85px);align-self:center;display:flex;flex-direction:column;align-items:flex-start;gap:23px}
+body .estate-kicker{display:block;letter-spacing:.15em;font-family:Hind,system-ui,sans-serif;font-weight:600;font-size:13px;color:#84693d;text-transform:uppercase}
+body .estate-copy .estate-kicker{color:#e7c690}
+body .estate-hero h1{font-size:clamp(41px,4.45vw,70px);line-height:1.04;margin:0;max-width:12ch;color:#fffbef;letter-spacing:-.03em}
+body .estate-hero p{font-size:clamp(16px,1.25vw,20px);max-width:47ch;line-height:1.65;color:#e4e5d8}
+body .estate-copy .acts{margin:0;gap:10px}
+body .estate-copy .estate-primary{background:#e3c58c;color:#273d2d;border-color:#e3c58c}
+body .estate-copy .estate-secondary{border-color:#f2e8cf;color:#fff9eb}
+body .estate-harvest{display:flex;gap:24px;border-top:1px solid #ffffff30;padding-top:18px;margin-top:7px;width:100%;max-width:350px}
+body .estate-harvest>span{display:flex;flex-direction:column;color:#efd19a;font:400 clamp(22px,2.4vw,32px)/1.3 var(--big)}
+body .estate-harvest small{font:600 11px/1.5 Hind,sans-serif;color:#e5e8d8;letter-spacing:.09em}
+body .estate-visual{position:relative;margin:0;overflow:hidden;background:#b1a17a;min-height:100%;display:grid}
+body .estate-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+body .estate-visual figcaption{position:absolute;bottom:0;inset-inline:0;padding:16px 22px;color:#fff8eb;background:linear-gradient(transparent,#15291fb8);font-size:13px;text-align:end}
+body .facts{background:#f0e9da!important;color:#263a2b;padding-block:24px;border-bottom:1px solid #e1d9c8}
+body .facts b{color:#54633d;font-size:clamp(24px,2.6vw,34px)}
+body .facts li+li{border-inline-start:1px solid #cec4ac}
+body .facts li{font-weight:500}
+body .estate-catalog{padding:0}
+body .catalog-heading{text-align:center;max-width:770px;margin:0 auto 34px}
+body .catalog-heading .estate-kicker{margin-bottom:9px}
+body .catalog-heading p{margin:13px auto 0;max-width:56ch;color:#52614f}
+body .estate-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+body .estate-product{border:1px solid #e0d7c6;background:#fffdf7;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 8px 26px #22372a09}
+body .estate-product-art{display:grid;place-items:end center;position:relative;isolation:isolate;overflow:hidden;height:clamp(264px,29vw,395px);padding:30px 24px 20px;background:radial-gradient(ellipse at 70% 22%,#eee8d1 0%,#cbceb2 48%,#9aab87 100%);border-bottom:1px solid #d7cfbd}
+body .estate-product-art:before{content:"";position:absolute;z-index:-1;inset:auto -5% 0;height:25%;background:linear-gradient(176deg,#e8d8b9 10%,#d3bb91 90%);box-shadow:inset 0 2px 0 #d2be99}
+body .estate-product-art:after{content:"";position:absolute;z-index:-1;bottom:13px;left:25%;right:15%;height:19px;border-radius:50%;background:#52452d45;filter:blur(8px);transform:skewX(-25deg)}
+body .estate-product-art img{max-height:100%;max-width:45%;width:auto;height:auto;align-self:end;object-fit:contain;filter:drop-shadow(7px 5px 8px #26352338);transition:transform .25s}
+body .estate-product.p250 .estate-product-art img{max-height:76%}
+body .estate-product.p500 .estate-product-art img{max-height:86%}
+body .estate-product.p1000 .estate-product-art img{max-height:96%}
+body .estate-product-art:hover img{transform:translateY(-3px)}
+body .estate-product-info{display:flex;flex-direction:column;padding:23px 25px 26px;gap:10px;flex:1}
+body .estate-size{color:#5c6c4a;font-size:15px;font-weight:600}
+body .estate-product-info h3{font-size:clamp(22px,2.15vw,29px);color:#253e2b}
+body .estate-product-info p{font-size:16px;color:#56634e;margin:0}
+body .estate-product-info strong{font-size:24px;color:#253e2b;line-height:1.3;margin-top:auto;padding-top:9px}
+body .estate-product-info a{margin-top:5px;align-self:stretch}
+body .catalog-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+body .bulk-banner{background:#263f2e;color:#fff9e9;border:0;padding-block:32px}
+body .bulk-banner h2{color:#fff9e9;font-size:clamp(27px,3vw,39px)}
+body .bulk-banner p{color:#e4e8da}
+body .bulk-banner .btn.f{background:#e3c58c;border-color:#e3c58c;color:#263f2e}
+body .estate-gift.one{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
+body .estate-gift-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+body .estate-gift-pair figure{margin:0;background:#fdfbf5;border:1px solid #e0d7c7;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+body .estate-gift-pair img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;display:block;background:#fff}
+body .estate-gift-pair figcaption{margin-top:9px;color:#59644d;text-align:center;font-size:13px}
+body .estate-gift .contact-actions{gap:8px}
+body .press{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#253d2c!important;align-items:stretch}
+body .estate-press{display:flex;flex-direction:column;justify-content:center;margin:0;background:#1b2d20;min-width:0}
+body .estate-press img{width:100%;height:auto;min-height:0;max-height:none;object-fit:contain}
+body .estate-press figcaption{padding:8px 13px;text-align:center;font-size:13px;color:#e5e5d7}
+body .press .st{padding-block:clamp(26px,4vw,55px);align-self:center}
+body .press .st h2{color:#fbf5e6}
+body .press .st p{color:#e7e9dc}
+body .ph{border-radius:4px;max-height:570px;object-fit:contain}
+body .life-grid article{border-radius:4px}
+body .life-grid img{height:clamp(180px,19vw,260px)}
+body .steps li,body .proof li,body .rc li,body .view,body .contact-visual img{border-radius:4px}
+body .estate-catalog .btn:focus-visible,body .estate-product-art:focus-visible{outline:3px solid #ac824c;outline-offset:3px}
+html[lang=ur] body .estate-kicker,html[lang=ur] body .estate-harvest small{letter-spacing:0;font-family:inherit;line-height:1.8;text-transform:none}
+html[lang=ur] body .estate-hero h1{font-size:clamp(36px,3.75vw,54px);line-height:1.55;max-width:18ch;letter-spacing:0}
+html[lang=ur] body h1,html[lang=ur] body h2,html[lang=ur] body h3{letter-spacing:0;line-height:1.5}
+html[lang=ur] body .estate-hero p{line-height:1.92}
+html[lang=ur] body .estate-harvest>span{font-family:Hind,system-ui,sans-serif;direction:ltr}
+html[lang=ur] body .estate-product-info{line-height:1.9}
+@media(max-width:850px){
+ body .estate-hero{grid-template-columns:1fr;min-height:0}
+ body .estate-copy{padding:40px max(5vw,18px) 35px;gap:16px}
+ body .estate-hero h1{font-size:clamp(40px,8vw,60px);max-width:18ch}
+ body .estate-visual{aspect-ratio:4/3;min-height:0}
+ body .estate-visual img{height:100%;object-fit:cover}
+ body .estate-harvest{padding-top:14px}
+ body .estate-product-info{padding:17px 15px 20px}
+ body .estate-product-art{height:clamp(230px,35vw,340px);padding:24px 12px 16px}
+ body .estate-product-art img{max-width:70%}
+ body .estate-gift.one{grid-template-columns:1fr}
+ body .press{grid-template-columns:1fr}
+ body .facts li+li{border-inline-start:0}
+ body .life-grid img{height:235px}
+}
+@media(max-width:580px){
+ body .estate-products{grid-template-columns:1fr;gap:15px}
+ body .estate-product{display:grid;grid-template-columns:43% 57%}
+ body .estate-product-art{height:100%;min-height:225px;padding:18px 12px 15px;border-bottom:0}
+ body .estate-product-art img{max-width:74%;max-height:200px!important}
+ body .estate-product.p250 .estate-product-art img{max-height:172px!important}
+ body .estate-product-info{padding:18px 13px;gap:5px}
+ body .estate-product-info strong{font-size:21px}
+ body .estate-product-info h3{font-size:22px}
+ body .estate-product-info p{font-size:14px}
+ body .estate-product-info .btn{padding-inline:8px;min-height:42px;font-size:14px}
+ body .estate-gift-pair{gap:8px}
+ body .estate-gift-pair figure{padding:5px}
+ body .estate-gift-pair figcaption{font-size:12px}
+ body .facts li{font-size:14px}
+ body .estate-copy .acts{width:100%}
+ body .estate-copy .btn{padding-inline:13px;flex:1}
+ body .estate-visual figcaption{font-size:11px;padding:10px}
+ body .estate-harvest{max-width:none}
+}
+/* Match the exact source bottle cut-outs to a natural limestone photo backdrop. */
+body .estate-product-art{display:flex;align-items:flex-end;justify-content:center;padding:22px 20px 30px;background:#a7a47b url('img/estate-packshot-backdrop.webp') center 74%/cover no-repeat}
+body .estate-product-art:before{display:none}
+body .estate-product-art:after{bottom:27px;left:32%;right:23%;height:15px;background:#32281960;filter:blur(6px)}
+body .estate-product-art img{display:block;flex:none;align-self:flex-end;max-width:58%;width:auto;height:92%;max-height:100%;object-fit:contain}
+body .estate-product.p250 .estate-product-art img{height:74%;max-height:74%}
+body .estate-product.p500 .estate-product-art img{height:86%;max-height:86%}
+body .estate-product.p1000 .estate-product-art img{height:96%;max-height:96%}
+body .view.estate-detail-art{background:#aca27a url('img/estate-packshot-backdrop.webp') center 70%/cover no-repeat}
+body .view.estate-detail-art svg{filter:drop-shadow(5px 6px 7px #332d2139)}
+@media(max-width:580px){
+ body .estate-product-art{padding:15px 9px 21px;min-height:225px;max-height:290px}
+ body .estate-product-art:after{bottom:20px;left:27%;right:18%}
+ body .estate-product-art img{max-width:74%;height:192px!important;max-height:192px!important}
+ body .estate-product.p250 .estate-product-art img{height:158px!important;max-height:158px!important}
+ body .estate-product.p500 .estate-product-art img{height:178px!important;max-height:178px!important}
+}
+body .estate-film .film-wrap{width:min(100%,360px)}
+body .estate-film .st{max-width:600px}
+body .estate-use-credits{margin-top:18px;color:#e5e8da;font-size:13px;max-width:none;line-height:1.7}
+body .estate-use-credits a{color:inherit;text-underline-offset:3px}
+body .uses li{overflow:hidden;border-radius:4px}
+body .uses li .photo{height:clamp(145px,17vw,225px);object-fit:cover;margin:0}
+body .uses li h3,body .uses li p,body .uses li a{padding-inline:14px}
+body .uses li p{padding-bottom:10px}
+body .pd .st h1{font-size:clamp(35px,4vw,53px)}
+html[lang=ur] body .pd .st h1{font-size:clamp(31px,4vw,49px)}
