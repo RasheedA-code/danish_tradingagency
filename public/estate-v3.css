@@ -1,0 +1,74 @@
+/* January 2027 refined third review: product photography, gifting, process. */
+body .estate-announcement{font-size:14px;margin:0;max-width:none;white-space:normal;line-height:1.5;color:#fff8e9}
+body .top .in{min-height:44px;gap:15px}
+body .estate-brand-title{display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:#e7ca91;max-width:100%;padding-bottom:6px}
+body .estate-brand-title span{font:400 clamp(24px,2.55vw,39px)/1.18 var(--big);letter-spacing:.025em;color:#f1d29b;text-wrap:balance}
+body .estate-brand-title strong{font:600 14px/1.25 Hind,system-ui,sans-serif;letter-spacing:.19em;border-block:1px solid #f1d29b50;padding:6px 1px 5px}
+body .estate-copy{gap:19px}
+body .estate-hero h1{font-size:clamp(40px,4.05vw,60px);line-height:1.05}
+body .estate-hero .estate-copy{padding-block:clamp(40px,5.2vw,75px)}
+body .estate-trust{background:#e9e1d0;border-bottom:1px solid #d9d0bf;padding:0 max(5vw,16px)}
+body .estate-trust .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center}
+body .estate-trust a{padding:15px 12px;display:flex;gap:9px;justify-content:center;align-items:center;text-decoration:none;color:#263f2e;font-weight:600;font-size:16px;text-align:center}
+body .estate-trust a+a{border-inline-start:1px solid #d4c8b1}
+body .estate-trust a:hover{text-decoration:underline;text-underline-offset:4px}
+body .estate-trust a span{color:#887142}
+body .estate-product-art{padding:0!important;display:block!important;height:auto!important;max-height:none!important;min-height:0!important;aspect-ratio:4/5;background:none!important}
+body .estate-product-art:before,body .estate-product-art:after{display:none!important}
+body .estate-products .estate-product .estate-product-art img{height:100%!important;width:100%!important;max-height:none!important;max-width:none!important;object-fit:contain!important;filter:none!important;display:block;transition:transform .25s}
+body .estate-product-art:hover img{transform:scale(1.015)}
+body .estate-product-info .unit-price{display:block;font-size:13px;color:#65734d;font-weight:500;margin-top:-6px}
+body .view.estate-detail-art{background:#f1e7cf!important;padding:0;overflow:hidden}
+body .view.estate-detail-art img.studio-detail{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;margin:0}
+body .th .studio-detail{display:block;width:100%;height:100%;object-fit:contain}
+body .provenance-detail{border-inline-start:3px solid #b89a62;background:#f0e8d8;padding:14px 18px;font-size:14px;line-height:1.5;color:#384e38}
+body .provenance-detail strong,body .provenance-detail span{display:block}
+body .provenance-detail span{margin:4px 0 6px}
+body .provenance-detail a{font-weight:600;text-underline-offset:3px}
+body .estate-gift.one{grid-template-columns:minmax(0,1fr) minmax(0,.85fr);align-items:center;gap:clamp(25px,5vw,80px)}
+body .estate-gift-single{margin:0;background:#fffdf7;border:1px solid #ded4bf;padding:12px}
+body .estate-gift-single img{display:block;width:100%;height:auto;object-fit:contain;max-height:720px}
+body .estate-gift-single figcaption{font-size:13px;margin-top:12px;color:#647051;text-align:center}
+body .gift-translation-intro{color:#62704e;font-size:15px}
+body .gift-translation{border-block:1px solid #d8cbb2;padding:20px 0}
+body .gift-translation h3{font-size:clamp(26px,3vw,34px);margin:0 0 16px;color:#263d2b}
+body .gift-translation ol{list-style:none;counter-reset:journey;display:grid;gap:15px}
+body .gift-translation li{counter-increment:journey;padding-inline-start:35px;position:relative;font-size:15px;line-height:1.58;color:#4b5a46}
+body .gift-translation li:before{content:counter(journey,decimal-leading-zero);position:absolute;inset-inline-start:0;top:0;color:#927443;font-weight:600;font-size:14px}
+body .gift-translation li b{display:block;color:#2b412e;margin-bottom:2px}
+body .gift-order-note{font-size:14px;color:#65704f}
+body .process-v3{background:#f1eadb!important;scroll-margin-top:90px}
+body .process-heading{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:center;margin-bottom:42px}
+body .process-heading .estate-kicker{margin-bottom:10px}
+body .process-heading h2{font-size:clamp(31px,4.1vw,55px);max-width:16ch}
+body .process-heading p{margin-top:14px;color:#53654c;max-width:58ch}
+body .process-orchard{margin:0;background:#21392a;border:1px solid #d1c4aa;color:#fff8e8}
+body .process-orchard video{display:block;width:100%;aspect-ratio:16/9;background:#14281b;object-fit:cover}
+body .process-orchard figcaption{padding:12px 14px;display:grid;gap:4px;font-size:14px}
+body .process-orchard figcaption span{font-size:12px;color:#e0e4d6}
+body .process-orchard figcaption a{color:inherit;text-underline-offset:3px}
+body .process-v3-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px;list-style:none;padding:0;margin:0}
+body .process-v3-card{background:#fffdf8;border:1px solid #e0d6c3;display:flex;flex-direction:column;overflow:hidden;min-width:0}
+body .process-media{position:relative;background:#d8d4bf;aspect-ratio:4/3;overflow:hidden}
+body .process-media img,body .process-media video{width:100%;height:100%;display:block;object-fit:cover}
+body .process-media video{background:#14281b;object-fit:contain}
+body .process-number{position:absolute;top:9px;inset-inline-start:9px;background:#263d2b;color:#fff7e9;padding:4px 10px;line-height:1.4;font-size:14px;font-weight:600;pointer-events:none}
+body .process-copy{padding:17px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+body .process-copy h3{font-size:clamp(20px,2vw,26px);color:#263e2b}
+body .process-copy p{font-size:15px;color:#50614c;line-height:1.56}
+body .process-credit{font-size:11px;color:#697658;border-top:1px solid #e5dfd0;padding-top:9px;line-height:1.45;margin-top:auto;overflow-wrap:anywhere}
+body .process-credit a{text-underline-offset:2px;color:inherit}
+body .process-proof{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#e7e5d6;border:1px solid #d6d0bd;padding:25px;margin-top:30px}
+body .process-proof h3{font-size:28px;margin-bottom:9px}
+body .process-proof p{max-width:60ch;color:#4c5d45;font-size:16px}
+body .estate-story-process{border-color:#f1d29b!important;color:#f1d29b!important}
+html[lang=ur] body .estate-brand-title span{font-family:var(--big);letter-spacing:0;line-height:1.6;font-size:clamp(25px,3.1vw,40px)}
+html[lang=ur] body .estate-brand-title strong{font-family:inherit;letter-spacing:0;font-size:15px;line-height:1.8}
+html[lang=ur] body .process-heading h2{max-width:none}
+html[lang=ur] body .process-copy p,html[lang=ur] body .process-credit{line-height:1.9}
+@media(max-width:850px){body .estate-hero .estate-copy{padding-block:38px}body .estate-brand-title span{font-size:clamp(26px,5.2vw,39px)}body .estate-hero h1{font-size:clamp(35px,7vw,54px)}body .process-v3-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}body .process-heading{grid-template-columns:1fr;gap:20px}body .process-orchard{max-width:620px;width:100%}body .process-proof{flex-direction:column;align-items:flex-start}body .estate-gift.one{grid-template-columns:1fr}body .estate-gift-single{max-width:520px;margin:auto}body .estate-trust .in{grid-template-columns:repeat(3,minmax(0,1fr))}body .estate-trust a{font-size:13px;padding:11px 5px}}
+@media(max-width:580px){body .estate-product{grid-template-columns:minmax(0,44%) minmax(0,56%)}body .estate-products .estate-product-art{height:100%!important;aspect-ratio:auto}body .estate-products .estate-product .estate-product-art img{object-fit:contain!important;background:#e9dec7}body .estate-product-info{padding:13px 11px}.estate-product-info .unit-price{font-size:11px!important}body .estate-announcement{font-size:12px}body .estate-trust a{font-size:12px;gap:3px;line-height:1.35}body .process-copy{padding:12px 11px}body .process-copy h3{font-size:20px}body .process-copy p{font-size:13px}body .process-credit{font-size:10px}body .gift-translation li{font-size:14px}}
+body .estate-brand-title strong{font-size:clamp(16px,1.5vw,20px);letter-spacing:.16em}
+html[lang=ur] body .estate-brand-title strong{font-size:19px;letter-spacing:0}
+html[lang=ur] body .estate-announcement{direction:rtl;text-align:right}
+body .process-heading h2[tabindex="-1"]:focus{outline:none}
