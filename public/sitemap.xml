@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://danishtradingagency.com/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://danishtradingagency.com/ur/</loc><lastmod>2026-12-30</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://danishtradingagency.com/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://danishtradingagency.com/"/><xhtml:link rel="alternate" hreflang="ur" href="https://danishtradingagency.com/ur/"/></url>
+  <url><loc>https://danishtradingagency.com/ur/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://danishtradingagency.com/"/><xhtml:link rel="alternate" hreflang="ur" href="https://danishtradingagency.com/ur/"/></url>
+  <url><loc>https://danishtradingagency.com/blog/loralai-olive-oil/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://danishtradingagency.com/blog/loralai-olive-oil/"/><xhtml:link rel="alternate" hreflang="ur" href="https://danishtradingagency.com/ur/blog/loralai-olive-oil/"/></url>
+  <url><loc>https://danishtradingagency.com/ur/blog/loralai-olive-oil/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://danishtradingagency.com/blog/loralai-olive-oil/"/><xhtml:link rel="alternate" hreflang="ur" href="https://danishtradingagency.com/ur/blog/loralai-olive-oil/"/></url>
 </urlset>

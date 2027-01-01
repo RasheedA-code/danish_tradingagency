@@ -1,0 +1,20 @@
+/* Regional recognition and article discovery. All medals identify the actual recipient. */
+body .regional-awards{background:#f1eadc;border-block:1px solid #d9cbb4;padding-block:clamp(32px,4vw,54px)}
+body .regional-awards-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+body .regional-awards .estate-kicker{margin-bottom:7px}
+body .regional-awards h2{font-size:clamp(28px,3.4vw,43px);margin-bottom:12px}
+body .regional-awards p{color:#53634b;font-size:16px;margin-bottom:16px}
+body .regional-awards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+body .regional-award-card{min-height:126px;padding:16px 10px;background:#fffdf6;border:1px solid #cabc9d;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center}
+body .regional-award-card span{font-size:16px;color:#50604b;font-weight:600}
+body .regional-award-card strong{color:#88642d;font:600 15px/1.4 Hind,sans-serif;letter-spacing:.045em}
+body .regional-award-card.silver strong{color:#626d70}
+body .regional-award-card small{font-size:12px;color:#56674c;line-height:1.35}
+body .regional-blog-teaser{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:26px;margin-top:32px;border:1px solid #ded3bc;background:#f3eddf;align-items:center;overflow:hidden}
+body .regional-blog-teaser img{width:100%;height:auto;object-fit:cover;min-height:250px;display:block}
+body .regional-blog-teaser>div{padding:22px 32px 25px 0}
+body .regional-blog-teaser h2{font-size:clamp(27px,3.2vw,43px);margin:8px 0 10px}
+body .regional-blog-teaser p{color:#59674f;margin:9px 0 17px}
+html[lang=ur] body .regional-blog-teaser>div{padding:22px 0 25px 32px}
+html[lang=ur] body .regional-award-card strong{font-family:inherit;letter-spacing:0}
+@media(max-width:790px){body .regional-awards-inner,body .regional-blog-teaser{grid-template-columns:1fr}body .regional-blog-teaser>div,html[lang=ur] body .regional-blog-teaser>div{padding:20px}body .regional-blog-teaser img{min-height:0}.regional-award-card small{font-size:11px!important}}
