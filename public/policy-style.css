@@ -1,0 +1,45 @@
+@import url('/blog-style.css');
+:root{--forest:#203b2b;--olive:#3b533c;--paper:#fcfaf4;--white:#fffdf8;--line:#e1d8c8}
+.policy-hero{background:var(--forest);color:#fff8e9;padding:55px max(5vw,20px) 58px}
+.policy-hero-inner{max-width:1190px;margin:auto}
+.policy-hero .kicker{display:block;margin:20px 0 12px}
+.policy-hero h1{font-size:clamp(39px,5vw,66px);max-width:940px}
+.policy-hero p{max-width:700px;color:#e2e6da;margin:16px 0 0}
+.policy-main{max-width:1190px;margin:0 auto;padding:46px 22px 72px}
+.policy-layout{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:56px;align-items:start}
+.policy-sidebar{position:sticky;top:20px;padding:22px;border:1px solid var(--line);background:#f2eee4;display:grid;gap:7px}
+.policy-sidebar strong{font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px;color:#59614c}
+.policy-sidebar a{display:block;padding:10px 12px;line-height:1.4;border-bottom:1px solid #ded7c6;font-size:15px;text-decoration:none}
+.policy-sidebar a:last-child{border-bottom:0}
+.policy-sidebar a:hover{background:#e9e2d1}
+.policy-sidebar a[aria-current=page]{background:var(--forest);color:#fff8ec;font-weight:600}
+.policy-article{max-width:780px;min-width:0;overflow-wrap:break-word}
+.policy-article h2{margin:35px 0 13px;font-size:clamp(26px,2.8vw,37px);line-height:1.25}
+.policy-article h2:first-child{margin-top:0}
+.policy-article p,.policy-article li{font-size:18px;line-height:1.65}
+.policy-article ol,.policy-article ul{padding-inline-start:25px;margin:12px 0 21px}
+.policy-article li{padding-inline-start:4px;margin-bottom:7px}
+.policy-article a{text-decoration-color:#9d8050;text-underline-offset:3px}
+.policy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.policy-card{display:flex;flex-direction:column;min-height:215px;padding:28px 24px;border:1px solid var(--line);background:var(--white);text-decoration:none;box-shadow:0 5px 16px #233c2510}
+.policy-card .num{color:#887044;font-size:13px;font-weight:600;letter-spacing:.1em}
+.policy-card h2{font-size:28px;margin:12px 0 10px;line-height:1.15}
+.policy-card p{color:#526351;font-size:16px;line-height:1.5;margin:0 0 17px}
+.policy-card span.more{font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px;margin-top:auto}
+.policy-card:hover{border-color:#7e895b;box-shadow:0 8px 25px #233c2520}
+.policy-help{margin:40px 0 0;padding:25px 30px;border:1px solid var(--line);background:#f0e9d9}
+.policy-help h2{font-size:29px;margin:0 0 12px}
+.policy-help p{margin-bottom:10px;font-size:16px}
+.policy-help address{font-style:normal;font-size:16px;line-height:1.55}
+.policy-help .blog-ctas{margin:18px 0 0}
+.policy-footer{display:flex;max-width:1190px;margin:auto;padding:25px 22px;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.policy-footer nav{display:flex;gap:12px 22px;flex-wrap:wrap;align-items:center}
+.policy-footer a{text-underline-offset:4px}
+html[lang=ur] .policy-sidebar strong{letter-spacing:0}
+html[lang=ur] .policy-hero h1{font-size:clamp(31px,4vw,49px)}
+html[lang=ur] .policy-article h2{font-size:clamp(23px,3vw,32px);line-height:1.75}
+html[lang=ur] .policy-card h2{font-size:24px;line-height:1.8}
+html[lang=ur] .policy-card p,html[lang=ur] .policy-article p,html[lang=ur] .policy-article li{font-size:16px;line-height:2.2}
+html[lang=ur] .policy-sidebar a{font-size:14px;line-height:1.9}
+@media(max-width:920px){.policy-layout{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:25px}.policy-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.policy-hero{padding:30px 18px 38px}.policy-main{padding:26px 16px 40px}.policy-layout{grid-template-columns:1fr;gap:24px}.policy-sidebar{position:static;padding:15px;grid-template-columns:1fr 1fr;gap:5px 10px}.policy-sidebar strong{grid-column:1/-1}.policy-sidebar a{font-size:14px;padding:9px 5px}.policy-article p,.policy-article li{font-size:16px}.policy-grid{grid-template-columns:1fr;gap:13px}.policy-card{min-height:0;padding:21px}.policy-card h2{font-size:26px}.policy-help{padding:20px}.policy-footer{padding:20px 16px}.policy-footer nav{gap:10px 16px}}
